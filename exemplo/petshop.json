@@ -1,0 +1,44 @@
+{
+  "pets": [
+    {
+      "nome": "Bidu",
+      "especie": "cachorro",
+      "dono": "Marina"
+    },
+    {
+      "nome": "Mel",
+      "especie": "gata",
+      "dono": "Carlos"
+    }
+  ],
+  "agendamentos": [
+    {
+      "pet": "Bidu",
+      "servico": "banho",
+      "data": "2026-12-16",
+      "hora": "09:00",
+      "valor": 60,
+      "status": "agendado"
+    },
+    {
+      "pet": "Mel",
+      "servico": "consulta",
+      "data": "2026-12-16",
+      "hora": "10:30",
+      "valor": 180,
+      "status": "agendado"
+    }
+  ],
+  "vacinas": [
+    {
+      "pet": "Bidu",
+      "vacina": "V10",
+      "vencimento": "2027-03-10"
+    },
+    {
+      "pet": "Mel",
+      "vacina": "V4",
+      "vencimento": "2026-12-28"
+    }
+  ]
+}
