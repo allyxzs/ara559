@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Receita por serviço da demo do ARA 559">
+<rect width="820" height="460" fill="#fdf6e3"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#43331f">ARA 559 — Pet Shops & Veterinárias</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#8a6d3a">Receita por serviço (sem cancelados) · dados fictícios da demo</text>
+<text x="40" y="130" font-family="Georgia,serif" font-size="15" fill="#43331f">banho</text>
+<rect x="260" y="116" width="400" height="16" rx="4" fill="#ecd9ac"/>
+<rect x="260" y="116" width="400" height="16" rx="4" fill="#b03a2e"/>
+<text x="675" y="130" font-family="Georgia,serif" font-size="13" fill="#43331f">4 · R$ 235,00</text>
+<text x="40" y="170" font-family="Georgia,serif" font-size="15" fill="#43331f">consulta</text>
+<rect x="260" y="156" width="400" height="16" rx="4" fill="#ecd9ac"/>
+<rect x="260" y="156" width="306" height="16" rx="4" fill="#b03a2e"/>
+<text x="675" y="170" font-family="Georgia,serif" font-size="13" fill="#43331f">1 · R$ 180,00</text>
+<text x="40" y="210" font-family="Georgia,serif" font-size="15" fill="#43331f">tosa</text>
+<rect x="260" y="196" width="400" height="16" rx="4" fill="#ecd9ac"/>
+<rect x="260" y="196" width="297" height="16" rx="4" fill="#b03a2e"/>
+<text x="675" y="210" font-family="Georgia,serif" font-size="13" fill="#43331f">2 · R$ 175,00</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#8a6d3a">Não orienta cuidado veterinário. Gráfico gerado pelo próprio ARA 559 (comando grafico).</text>
+</svg>
